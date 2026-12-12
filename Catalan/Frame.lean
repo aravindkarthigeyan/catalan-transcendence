@@ -3,7 +3,7 @@ import Catalan.Embedding
 import Mathlib.Tactic.DeriveFintype
 
 /-!
-# A concrete remaining goal on the two path blocks
+# An alternative criterion on the two path blocks
 
 The two logarithmic projections of the length-two path have torsion
 endpoint ratios. Their winding numbers vanish on the cyclotomic kernel
@@ -160,8 +160,8 @@ def Frame.toPathData (F : Frame K) : PathData K Slot where
   shape := F.shape
   kummer s hs h := kummer_of_winding hs (F.transport s hs h).2.2.2
 
-/-- The unresolved construction, stated as a separate proposition so the
-exact remaining input is visible in the final theorem. -/
+/-- An alternative input using winding residues. The main theorem instead
+uses the two vertices constructed via the curve comparison. -/
 def HasCatalanFrame : Prop :=
   ∃ (K : IntermediateField ℚ ℂ) (_ : NumberField K), Nonempty (Frame K)
 

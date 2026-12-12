@@ -53,8 +53,9 @@ theorem catalan_integral_identity :
     2 * wordIntegral 1 - tau * logPoint = 4 * I * (G : ℂ) := by
   rw [integral_system.endpoint.2.2, path_correction]
 
-/-- Exact remaining interface for the word block. The three values on the
-right are concrete interval integrals, with no Catalan constant in the data. -/
+/-- Interface for the word block constructed in upstream/CatalanCurve.lean.
+The three values are concrete interval integrals, with no Catalan
+constant in the data. -/
 structure PathComparison where
   ι : Type
   [finiteIndex : Fintype ι]

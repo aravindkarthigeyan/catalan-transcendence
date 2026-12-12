@@ -22,8 +22,8 @@ Catalan/Sign.lean 2eb9b10466a11aa1bc39b125a61d79d90cbd0e70263497cd6929d654f1f3c3
 Catalan/Embedding.lean 84533f4bd268657a4ec8bd842587fd79a862f6f17fa269e56b52788322c51b84
 Catalan/Orbit.lean 69b6e1a83a5bacfa22d774238d7b23b949f4aad40851c4d36b72efbc15b638c3
 Catalan/Dyadic.lean 09e1e45df11b5560c9d8729ffa22bb7257eb1a3101b0f255c2fdfdc58ef390a4
-Catalan/Bridge.lean af0d16c1d5162af79aacf5ae8fdf06acf623751cd7e592386cf3641422d7668c
-Catalan/Frame.lean af8c4c157736f937d9fc4099f1d77928ac757d57dca02bfe43b1a6456343d345
+Catalan/Bridge.lean 66e508e232c84a7490c7387c7a04a226bdee96ca02890d21969a383ab4f9930b
+Catalan/Frame.lean 18c634cd5dadd62409562a90fc0edb885c5edbfcdc7e009267ff7f0cc2384618
 Catalan/Force.lean 6d870df55e9524839eb6fa071b9453020db9b17cee594734befb0086bf1727c9
 Catalan/Lower.lean 8cf05898f30ec7e88dca117b1c6e9ab2250fb0f1498ea1d0fe76214a027a269f
 Catalan/Comparison.lean 04f1616db86f8db156da6c8114c3a1d6385c47a7ca8470dad6ded92dcfec226d
@@ -45,12 +45,12 @@ Catalan/Derivative.lean 9aedd3d95c27109f525f2b4668e6a67533e4f9713ed1c137a7b21340
 Catalan/Arc.lean 6a8079e1237429f6c9b0070c24cd3aab63616f00f04c6d4328d869643df2bf58
 Catalan/Holonomy.lean 9ce0d2cfd61ecbb284cef7c41d1fa704a9062e7b6246a4da3e6bc9905000a785
 'CatalanProof.ArcHolonomy.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
-Catalan/Iterated.lean f9d61126646871109bb9b212348fafeee8752bf29ad809cce5449df8237f234c
+Catalan/Iterated.lean c193f6f9451bad8ba6e1c36635078344b38589ec0fee8a0c56d124b5c8995a86
 'CatalanProof.catalan_integral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 CatalanProof.transcendental_of_path_comparison (d : LoopD.DQual) [Closure] (Gm : LogVertex principalLog)
   (F : PathComparison) : Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
 'CatalanProof.transcendental_of_path_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
-Catalan.lean 55b484efbe4b9438344dc5b034297fad1e0c91f7226a13d679c53e2aba76f6de
+Catalan.lean 1aee24858217a878523637ee9af4b3137cec5c6e30762c2b3493ad985c49b110
 CatalanProof.catalan_integral_identity : 2 * wordIntegral 1 - tau * logPoint = 4 * Complex.I * ↑G
 'CatalanProof.catalan_integral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 CatalanProof.transcendental_of_path_comparison (d : LoopD.DQual) [Drive.Closure] (Gm : LogVertex principalLog)
@@ -70,4 +70,4 @@ CatalanProof.transcendental_catalan_series (d : LoopD.DQual) (h : HasCatalanFram
 'CatalanProof.dyadic_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CatalanProof.G_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
 PASS: conditional targets. The explicit hypotheses remain visible above.
-Not built here: the optional integration with the full OpenAI library.
+Use upstream/check_full.py for the geometric comparison and full theorem.

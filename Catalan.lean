@@ -3,9 +3,9 @@ import Catalan.Iterated
 /-!
 # Catalan's constant
 
-Each entry point displays its hypotheses. The upstream OpenAI library
-supplies the transfer and closure theorems. The specialized period data
-still have to be constructed.
+This standalone target exposes the hypotheses used in the reduction.
+The specialized period data are constructed in upstream/CatalanCurve.lean.
+The complete theorem is in upstream/WithOpenAI.lean.
 -/
 
 open OAI.NumberTheory.Transcendence

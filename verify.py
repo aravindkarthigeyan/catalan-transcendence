@@ -110,7 +110,7 @@ def main():
                         "[propext, Classical.choice, Quot.sound]") not in msg:
                     raise SystemExit("Unexpected axiom report for " + name)
     print("PASS: conditional targets. The explicit hypotheses remain visible above.")
-    print("Not built here: the optional integration with the full OpenAI library.")
+    print("Use upstream/check_full.py for the geometric comparison and full theorem.")
 
 
 if __name__ == "__main__":

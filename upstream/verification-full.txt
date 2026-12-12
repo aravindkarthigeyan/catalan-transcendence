@@ -1,0 +1,107 @@
+Catalan transcendence | Lean 4.34.1 | 2026-12-12
+
+OpenAI revision 0a7d702ba75db81ba09de7600adeefcd637588c1
+Mathlib revision d13f23b723b8a846827a245b89c10fc7d3f11612
+
+Verification scope
+The OpenAI imports were compiled locally from pinned sources in stages
+against the prebuilt Mathlib dependency tree. The final replay below
+rebuilt all 27 project files in an empty output directory against those
+OpenAI objects. It reused the 705 OpenAI object files produced earlier.
+For a clean build from source, follow UPSTREAM.md and omit --prebuilt.
+
+Additional Lean kernel replay against imports
+leanchecker -v upstream.CatalanCurve     exit 0
+leanchecker -v upstream.WithOpenAI       exit 0
+
+SHA-256 of project Lean files outside the standalone build
+upstream/ArcPath.lean 8b6d388f0656755d8d24372ab3183b5d125ee042ca81002189e883ffcb6f2b77
+upstream/Basis.lean f3e0b3580c89e14d28aace6c295fc0a6cdd1f002827e3e9fc1769b30045062a5
+upstream/CatalanCurve.lean ebd1c19490579f400dc9536f17675b9366aefb9ae21e69f8121f23dfcc6f31ea
+upstream/Frames.lean 699ef2a52bc0677371bb9c0c5011177ab05e3ef2f8691f87379d926080f1795b
+upstream/Orientation.lean 13873b29ee0e65c666961c99038bb686770781681eadbe5e91172b9b4ac60d7f
+upstream/WithOpenAI.lean 9440de4290cca8bcef40d8277a2223168eebba86960bdd322b8ba1bcf3ddb4aa
+
+Output from upstream/check_full.py with --snapshot --prebuilt and --jobs 4
+
+732 modules, including 705 OpenAI sources.
+OpenAI source SHA-256 e1de274623519a72dac86b860ca4782546beb6a229708b4ff774e3e5d3875d7f
+Reusing prebuilt OpenAI modules. Omit --prebuilt for a clean source build.
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+upstream/Orientation
+'CatalanProof.loopEquiv_true' depends on axioms: [propext, Quot.sound]
+'CatalanProof.flipSecondBasis_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Series
+Catalan/Embedding
+Catalan/Sign
+'CatalanProof.exists_cyclotomic_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Orbit
+Catalan/Boundary
+Catalan/Derivative
+Catalan/Arc
+Catalan/Dyadic
+Catalan/Holonomy
+'CatalanProof.ArcHolonomy.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Bridge
+Catalan/Frame
+Catalan/Lower
+Catalan/Force
+Catalan/Comparison
+CatalanProof.transcendental_of_comparison (d : LoopD.DQual) (h : HasComparisonData) :
+  Transcendental ℚ OAI.InternalCatalan.catalan
+'CatalanProof.transcendental_of_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Gaussian
+Catalan/Kummer
+Catalan/Blocks
+Catalan/Assembly
+CatalanProof.transcendental_of_two_vertices (d : LoopD.DQual) [Drive.Closure] (G : LogVertex principalLog)
+  (W : WordVertex gaussian) : Transcendental ℚ OAI.InternalCatalan.catalan
+'CatalanProof.transcendental_of_two_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.gaussian_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Words
+'CatalanProof.wordOfPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Iterated
+'CatalanProof.catalan_integral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_of_path_comparison (d : LoopD.DQual) [Closure] (Gm : LogVertex principalLog)
+  (F : PathComparison) : Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
+'CatalanProof.transcendental_of_path_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan
+CatalanProof.catalan_integral_identity : 2 * wordIntegral 1 - tau * logPoint = 4 * Complex.I * ↑G
+'CatalanProof.catalan_integral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_of_path_comparison (d : LoopD.DQual) [Drive.Closure] (Gm : LogVertex principalLog)
+  (F : PathComparison) : Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
+'CatalanProof.transcendental_of_path_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_series_of_vertices (d : LoopD.DQual) [Drive.Closure] (Gm : LogVertex principalLog)
+  (W : WordVertex gaussian) : Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
+'CatalanProof.transcendental_series_of_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_of_comparison (d : LoopD.DQual) (h : HasComparisonData) :
+  Transcendental ℚ OAI.InternalCatalan.catalan
+'CatalanProof.transcendental_of_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_catalan_series (d : LoopD.DQual) (h : HasCatalanFrame) :
+  Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
+'CatalanProof.transcendental_catalan_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.transcendental_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.li2_I_sub_neg_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.dyadic_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.G_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+upstream/Basis
+'CatalanProof.signed_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.signed_normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+upstream/ArcPath
+'CatalanProof.ArcPath.integrals' depends on axioms: [propext, Classical.choice, Quot.sound]
+upstream/Frames
+'CatalanProof.logVertex_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.comparison_of_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+upstream/CatalanCurve
+CatalanProof.pathComparison_exists [CurveTopo] [Curves.Perfect] [FreeLine] [ProGalois] [CoverReady False] :
+  Nonempty PathComparison
+'CatalanProof.pathComparison_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_catalan_of_openai [CurveTopo] [Curves.Perfect] [FreeLine] [ProGalois] [CoverReady False]
+  [Drive.Closure] (d : LoopD.DQual) : Transcendental ℚ OAI.InternalCatalan.catalan
+'CatalanProof.transcendental_catalan_of_openai' depends on axioms: [propext, Classical.choice, Quot.sound]
+upstream/WithOpenAI
+CatalanProof.transcendental_catalan : Transcendental ℚ OAI.InternalCatalan.catalan
+'CatalanProof.transcendental_catalan' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_odd_square_sum : Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
+'CatalanProof.transcendental_odd_square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: closed Catalan transcendence theorem and explicit series.

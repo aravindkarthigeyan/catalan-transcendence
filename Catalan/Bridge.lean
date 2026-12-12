@@ -3,9 +3,9 @@ import Catalan.Dyadic
 /-!
 # Application of OpenAI's qualitative drive transfer interface
 
-This file isolates a remaining geometric obligation. It neither assumes an
-irrationality statement nor postulates any new axiom. The existence of the
-ready path system below is **not proved here**.
+This file proves the transfer step given a ready path system. The full
+proof supplies its comparison data through the two vertices constructed
+in upstream/Frames.lean and upstream/CatalanCurve.lean.
 -/
 
 noncomputable section
