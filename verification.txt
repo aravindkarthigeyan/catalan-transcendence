@@ -1,0 +1,73 @@
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+Lean (version 4.34.1, x86_64-w64-windows-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+OAI/NumberTheory/Catalan/Estimates/Contract.lean 870baeca60cbf21e8b6216c852cef7347a16f812dc76264855147f0273b78fd1
+OAI/NumberTheory/Transcendence/Basic.lean 29b065966638fc72d7689a324c0d0299705409c99e43f28074c6a6bfb35fac28
+OAI/NumberTheory/Transcendence/MatrixApprox/Defs.lean 99afa0dbb16841bcf0950676e42d0ee622cd1077193043354e67a2c97c1ac566
+OAI/NumberTheory/Transcendence/Drive/AGL.lean 517e1764c8d87f51b907ab9bc26abcf0200f34d93dcbff863864b1d5d8f441b0
+OAI/NumberTheory/Transcendence/Torsion/ZHat.lean e30bde8a27f657f5f168de59c116b80cf5fe965bb7d03a4ce1c386b271869631
+OAI/NumberTheory/Transcendence/Arith/Galois.lean ab2f9f2358a899392b22162b9471dc6084b00c8c450bb7a998f428cece2a38b2
+OAI/NumberTheory/Transcendence/Arith/AlgHeight/Defs.lean 85bfec475c4da961fc3c1e07793ec25af5657b8c94cbe39ea08e207925f7330a
+OAI/NumberTheory/Transcendence/Drive/Defs.lean e383fab4467a7dd71c980c807062604a9f105247e96b44fd4426fa3b99cdacb8
+OAI/NumberTheory/Transcendence/MixedTate/LoopD/Qual.lean b06eced55a1895aaa4d5cfbc0864a691bd4ae0f73da28bd7d0515bca3e97d42a
+OAI/NumberTheory/Transcendence/Groups/RSys/Matrix.lean 62fb55cfb1d4289d1d9ea610d4c7d425830035cb3f40e378ccea3885c53c9ebc
+OAI/NumberTheory/Transcendence/Groups/RSys/Block.lean 813277390062295fec15a4f6236ef10a86d93bd5717c85ed60659ad213fa8143
+OAI/NumberTheory/Transcendence/Drive/Operations.lean f0bc75bfb4ce82ad56c8a4e004dc8d01899e4b32860578ff6ae4e9bf913206c1
+OAI/NumberTheory/Transcendence/Shared/Logs.lean 6a3340ee5e7b87ae1690c678f0e23a595ccdb22dcfb24aa442bb9cbb86fcae24
+OAI/NumberTheory/Transcendence/Shared/ModCyc.lean f609abe77f5fd65f7ae4c243d95b614d7c69883d16fac55d3eaaf7cbe8a44aa9
+OAI/NumberTheory/Transcendence/PadicLogarithms/Kummer.lean 15470b1f466dc345e5cdb57974391b358a5bcf7172e7e26a15ceed169eb428a2
+OAI/NumberTheory/Transcendence/PadicLogarithms/LogData.lean e40710d7642d4378779a5f773044a4a9f1a209c5e561d16aaf0278ca4cd01a7a
+Catalan/Series.lean 72c5b0b7b222c0f8338cf5d475812faa8b5d6fb4fbe430ae09cf350b39da44b9
+Catalan/Sign.lean 2eb9b10466a11aa1bc39b125a61d79d90cbd0e70263497cd6929d654f1f3c377
+'CatalanProof.exists_cyclotomic_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Embedding.lean 84533f4bd268657a4ec8bd842587fd79a862f6f17fa269e56b52788322c51b84
+Catalan/Orbit.lean 69b6e1a83a5bacfa22d774238d7b23b949f4aad40851c4d36b72efbc15b638c3
+Catalan/Dyadic.lean 09e1e45df11b5560c9d8729ffa22bb7257eb1a3101b0f255c2fdfdc58ef390a4
+Catalan/Bridge.lean af0d16c1d5162af79aacf5ae8fdf06acf623751cd7e592386cf3641422d7668c
+Catalan/Frame.lean af8c4c157736f937d9fc4099f1d77928ac757d57dca02bfe43b1a6456343d345
+Catalan/Force.lean 6d870df55e9524839eb6fa071b9453020db9b17cee594734befb0086bf1727c9
+Catalan/Lower.lean 8cf05898f30ec7e88dca117b1c6e9ab2250fb0f1498ea1d0fe76214a027a269f
+Catalan/Comparison.lean 04f1616db86f8db156da6c8114c3a1d6385c47a7ca8470dad6ded92dcfec226d
+CatalanProof.transcendental_of_comparison (d : LoopD.DQual) (h : HasComparisonData) :
+  Transcendental ℚ OAI.InternalCatalan.catalan
+'CatalanProof.transcendental_of_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Gaussian.lean 362ad09cfc167a37ae6f6f457c99e1c677b4a06709628893583729789faf2340
+Catalan/Kummer.lean c56086c2994a233deb4abfe1f42c84f66ef8fa9430b78738ff7e37625a4dd4a0
+Catalan/Blocks.lean 6deeba653f000fbd2de065434210e85916b85cc25bf4aeb09022ec01dd2fbcc4
+Catalan/Assembly.lean 01ab7d32e84345a995ab5f2d785530c22bc5e7901e6977be5a34787a46afce42
+CatalanProof.transcendental_of_two_vertices (d : LoopD.DQual) [Drive.Closure] (G : LogVertex principalLog)
+  (W : WordVertex gaussian) : Transcendental ℚ OAI.InternalCatalan.catalan
+'CatalanProof.transcendental_of_two_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.gaussian_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Words.lean ad25ccddde22670d380cff66a7a24d3ea32707c4586229bf165f0ade0b0295e9
+'CatalanProof.wordOfPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Boundary.lean d556789550d7c1308585b3689d1c3b7bd75be8b3113867d34e9254af754c6fe6
+Catalan/Derivative.lean 9aedd3d95c27109f525f2b4668e6a67533e4f9713ed1c137a7b213404287f3bc
+Catalan/Arc.lean 6a8079e1237429f6c9b0070c24cd3aab63616f00f04c6d4328d869643df2bf58
+Catalan/Holonomy.lean 9ce0d2cfd61ecbb284cef7c41d1fa704a9062e7b6246a4da3e6bc9905000a785
+'CatalanProof.ArcHolonomy.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan/Iterated.lean f9d61126646871109bb9b212348fafeee8752bf29ad809cce5449df8237f234c
+'CatalanProof.catalan_integral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_of_path_comparison (d : LoopD.DQual) [Closure] (Gm : LogVertex principalLog)
+  (F : PathComparison) : Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
+'CatalanProof.transcendental_of_path_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Catalan.lean 55b484efbe4b9438344dc5b034297fad1e0c91f7226a13d679c53e2aba76f6de
+CatalanProof.catalan_integral_identity : 2 * wordIntegral 1 - tau * logPoint = 4 * Complex.I * ↑G
+'CatalanProof.catalan_integral_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_of_path_comparison (d : LoopD.DQual) [Drive.Closure] (Gm : LogVertex principalLog)
+  (F : PathComparison) : Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
+'CatalanProof.transcendental_of_path_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_series_of_vertices (d : LoopD.DQual) [Drive.Closure] (Gm : LogVertex principalLog)
+  (W : WordVertex gaussian) : Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
+'CatalanProof.transcendental_series_of_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_of_comparison (d : LoopD.DQual) (h : HasComparisonData) :
+  Transcendental ℚ OAI.InternalCatalan.catalan
+'CatalanProof.transcendental_of_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalanProof.transcendental_catalan_series (d : LoopD.DQual) (h : HasCatalanFrame) :
+  Transcendental ℚ (∑' (j : ℕ), (-1) ^ j / ↑(2 * j + 1) ^ 2)
+'CatalanProof.transcendental_catalan_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.transcendental_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.li2_I_sub_neg_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.dyadic_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanProof.G_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: conditional targets. The explicit hypotheses remain visible above.
+Not built here: the optional integration with the full OpenAI library.

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.lean text eol=lf
+# Preserve the verified bytes of the original source, including its final blank line.
+Catalan/Series.lean -text
+*.py text eol=lf
+*.md text eol=lf
