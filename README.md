@@ -92,4 +92,4 @@ To work on the missing step, start with the definition of [`PathComparison`](Cat
 
 ## Sources
 
-The 16 files under [OAI](OAI/) come from [openai/math at `0a7d702`](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI) under the [Apache 2.0 license](LICENSE-OAI). They include OpenAI’s definition of Catalan’s constant and the transfer interface. The [upstream irrationality result](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/005.md) is a separate result and is not needed in this reduction.
+The 16 files under [OAI](OAI/) come from [openai/math at `0a7d702`](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI) under the [Apache 2.0 license](OAI/LICENSE). They include OpenAI’s definition of Catalan’s constant and the transfer interface. The [upstream irrationality result](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/docs/005.md) is a separate result and is not needed in this reduction.
